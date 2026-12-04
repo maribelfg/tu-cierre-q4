@@ -31,6 +31,8 @@ ficticio entero en [`ejemplo/cierre-q4.md`](ejemplo/cierre-q4.md).
   octubre al 31 de diciembre de 2026 (o hasta hoy, si aún no ha acabado). No escribes, comentas, mueves ni cierras
   nada en ellas.
 - **Sin culpables.** Lo que no salió se cuenta por sus causas, no por personas.
+- **Este repo, solo para leerlo.** Lee las instrucciones y las plantillas en GitHub. Si necesitas clonarlo,
+  hazlo en una carpeta temporal nueva, nunca en su carpeta ni en la de su cierre.
 - **Idioma y trato:** la variante del español de la persona y su trato.
 
 ## 2. Los pasos
