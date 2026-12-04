@@ -25,7 +25,7 @@ test('la frase de mejora se reconoce arriba y se cuenta en README y CONTRIBUTING
 });
 
 test('reglas que no se pueden perder', () => {
-  for (const t of ['Una pregunta cada vez.', 'Ni una cifra inventada.', '«falta el dato», nunca lo estimas',
+  for (const t of ['Una pregunta cada vez.', 'Si necesitas clonarlo, hazlo en una carpeta temporal nueva', 'Ni una cifra inventada.', '«falta el dato», nunca lo estimas',
     'Tampoco inventes por qué algo salió', 'Lo que propones, marcado.', 'mire si su empresa lo permite',
     'pregunta antes de leer cada una', 'No escribes, comentas, mueves ni cierras nada en ellas', 'Sin culpables.',
     'los mismos apartados, en el mismo orden', 'repásalo', 'Si ya existe, no la pises',
